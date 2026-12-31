@@ -1,0 +1,2 @@
+DROP TABLE IF EXISTS WorspaceMembers;
+DROP TABLE IF EXISTS Workspaces;
